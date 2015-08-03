@@ -25,3 +25,5 @@ may well also rely on the following publicly available toolboxes.
 * [UnitTestToolbox](https://github.com/isetbio/UnitTestToolbox)
 * [SilentSubstitutionToolbox](https://github.com/spitschan/SilentSubstitutionToolbox)
 * [RenderToolbox](http://rendertoolbox.org)
+
+Some routines may depend on datasets that are too large to put on gitHub.  We are working on ways to effectively share large datasets and hope to be able to have this work transparently in the future.  If you try running something that doesn't work because of missing data, contact [David Brainard](mailto:brainard@psych.upenn.edu).
