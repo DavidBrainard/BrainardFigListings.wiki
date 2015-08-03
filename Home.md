@@ -23,4 +23,4 @@ may well also rely on the following publicly available toolboxes.
 * [ISETBIO](http://isetbio.org)
 * [BrainardLabToolbox](https://github.com/DavidBrainard/BrainardLabToolbox)
 * [UnitTestToolbox](https://github.com/isetbio/UnitTestToolbox)
-* [SilentSubstitutionToolbox(https://github.com/spitschan/SilentSubstitutionToolbox)
+* [SilentSubstitutionToolbox](https://github.com/spitschan/SilentSubstitutionToolbox)
